@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>日本慢活山海 6日遊指南</title>
+    <title>日本慢活山海 6日遊指南 (最終定案版)</title>
     <!-- 引入 Tailwind CSS 與 Google Font -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght=400;500;700&display=swap" rel="stylesheet">
@@ -11,22 +11,21 @@
         body { font-family: 'Noto Sans TC', sans-serif; }
         details summary::-webkit-details-marker { display: none; }
         details summary { list-style: none; }
-        /* 隱藏捲動條但保留功能 */
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
 </head>
 <body class="bg-[#F6F8F6] text-[#2C3B32] flex flex-col min-h-screen">
 
-    <!-- 網頁頂部：深濃抹茶綠視覺 -->
+    <!-- 網頁頂部視覺 -->
     <header class="relative bg-[#3F5E4D] text-white py-12 px-4 text-center shadow-sm overflow-hidden">
         <div class="absolute -right-10 -bottom-10 text-[#2F473A] opacity-20 text-9xl select-none">🌿</div>
         <div class="absolute -left-10 -top-10 text-[#2F473A] opacity-20 text-9xl select-none">🍵</div>
         
         <h1 class="text-3xl font-bold tracking-wide flex justify-center items-center gap-2">
-            🍵 日本慢活山海 6日遊
+            🍵 日本阪京神慢活 6日遊
         </h1>
-        <p class="text-xs mt-3 text-emerald-100/80 tracking-widest">親近自然 ・ 歷史體驗 ・ 大眾運輸漫遊</p>
+        <p class="text-xs mt-3 text-emerald-100/80 tracking-widest">最終定案版・舒適捷運化路網・購物與景點完美平衡</p>
     </header>
 
     <main class="max-w-3xl mx-auto p-4 mt-6 space-y-6 flex-grow w-full">
@@ -34,19 +33,18 @@
         <!-- 區塊：旅宿基地與即時情報面板 -->
         <section class="bg-white p-5 rounded-xl border-l-4 border-[#3F5E4D] shadow-sm space-y-4">
             <h2 class="text-base font-bold text-[#3F5E4D] flex items-center gap-2">
-                🏠 旅宿資訊 & 💴 換匯即時情報
+                🏠 旅宿基地與交通情報
             </h2>
             
-            <!-- 資訊與換匯即時欄 -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm border-b border-stone-100 pb-4">
                 <div class="space-y-1.5 text-stone-600">
-                    <p><b>京都旅宿（D1-D4）：</b>清水五條「万葉庵」万葉</p>
-                    <p><b>神戶旅宿（D5）：</b>神戶全日空皇冠假日酒店</p>
+                    <p><b>京都旅宿（D1-D4）：</b>GOOD NATURE HOTEL KYOTO (河原町站旁)</p>
+                    <p><b>神戶旅宿（D5）：</b>神戶三宮雷姆+飯店 (remm Plus - 車站正上方)</p>
                 </div>
                 <div class="bg-[#F1F5F2] p-3 rounded-lg border border-emerald-100/80 text-xs text-emerald-950 space-y-1">
-                    <p class="font-bold flex items-center gap-1">📊 系統提示（當前時間：2026年6月）</p>
+                    <p class="font-bold flex items-center gap-1">✨ 行程特色重點</p>
                     <p class="text-stone-700 leading-relaxed">
-                        <b>日幣換匯建議：</b>目前日幣匯率仍處於<b>歷史相對低檔（約 0.20 - 0.21 徘徊）</b>，整體趨勢<b>「明顯偏低」</b>。建議出發前利用線上結匯分批入手，搭配高回饋信用卡消費最劃算。
+                        完全取消遠途舟車勞頓（取消天橋立），加入<b>大阪門真 Costco + LaLaport 雙購物</b>，D5-D6 直結神戶三宮車站正上方，輕鬆無負擔！
                     </p>
                 </div>
             </div>
@@ -59,52 +57,25 @@
                         <span class="text-emerald-600 group-open/mainlink:rotate-180 transition-transform duration-200">▼</span>
                     </summary>
                     <div class="p-4 bg-white border-t border-emerald-100 space-y-4 text-xs">
-                        
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <!-- 類別 1 -->
                             <div class="space-y-1.5">
                                 <p class="font-bold text-[#3F5E4D] border-b border-emerald-100 pb-1">🛏️ 旅宿導航與官網</p>
                                 <ul class="space-y-1 list-disc pl-4 text-stone-600">
-                                    <li><a href="https://maps.app.goo.gl/3jP8UJ7QVYhtxNgg9" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">京都民宿「万葉庵」Google Maps</a></li>
-                                    <li><a href="https://www.kyoto-machiya-inn.com/accommodations/yorozuha/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">京都民宿「万葉庵」官方網站</a></li>
-                                    <li><a href="https://maps.app.goo.gl/YfS7KshXv16V7H8MA" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">神戶全日空皇冠假日酒店 Google Maps</a></li>
-                                    <li><a href="https://www.anacrowneplaza-kobe.jp/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">神戶全日空皇冠假日酒店 官方網站</a></li>
+                                    <li><a href="https://maps.app.goo.gl/3XzS4sM4eE53sB6X8" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">Good Nature Hotel Kyoto 地圖</a></li>
+                                    <li><a href="https://goodnaturehotel.jp/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">Good Nature Hotel 官方網站</a></li>
+                                    <li><a href="https://maps.app.goo.gl/398eQvA84ZqLpS1p8" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">神戶三宮雷姆+飯店 地圖</a></li>
                                 </ul>
                             </div>
-                            <!-- 類別 2 -->
                             <div class="space-y-1.5">
-                                <p class="font-bold text-[#3F5E4D] border-b border-emerald-100 pb-1">🚌 交通規範與票券</p>
+                                <p class="font-bold text-[#3F5E4D] border-b border-emerald-100 pb-1">🚌 交通營運官網與時刻表</p>
                                 <ul class="space-y-1 list-disc pl-4 text-stone-600">
-                                    <li><a href="https://timetable.nishinihonjrbus.co.jp/timeline/2-2-D-2Kobe.html" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">神戶機場利木津巴士 即時時刻表</a></li>
-                                    <li><a href="https://www.westjr.co.jp/global/tc/timetable/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">JR西日本 官方繁中時刻表查詢系統</a></li>
-                                    <li><a href="https://www.westjr.co.jp/global/tc/howto/baggage/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">JR西日本 新幹線特大行李預約規範</a></li>
-                                    <li><a href="https://www.sagano-kanko.co.jp/tc/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">嵐山嵯峨野小火車 繁中官網</a></li>
-                                    <li><a href="https://www.kkday.com/zh-tw/product/productlist/%E5%A4%A9%E6%A9%8B%E7%AB%8B?tab_key=" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">D4 天橋立相關 KKday精選行程列表</a></li>
+                                    <li><a href="https://www.kobe-port-liner.co.jp/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">神戶 Port Liner 官網</a></li>
+                                    <li><a href="https://www.hankyu.co.jp/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">阪急電鐵 路線與時刻表</a></li>
+                                    <li><a href="https://www.osaka-monorail.co.jp/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">大阪單軌電車 官網</a></li>
+                                    <li><a href="https://www.keihan.co.jp/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">京阪電車 繁中官網</a></li>
                                 </ul>
                             </div>
                         </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 border-t border-dashed border-stone-100">
-                            <!-- 類別 3 -->
-                            <div class="space-y-1.5">
-                                <p class="font-bold text-[#3F5E4D] border-b border-emerald-100 pb-1">🍵 景點體驗與觀光</p>
-                                <ul class="space-y-1 list-disc pl-4 text-stone-600">
-                                    <li><a href="https://www.kiyomizudera.or.jp/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">音羽山 清水寺 官方網站</a></li>
-                                    <li><a href="https://travel.ujicci.or.jp/app/public/shop/language/tw/12" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">宇治觀光協會 (對鳳庵茶道體驗)</a></li>
-                                    <li><a href="https://maps.google.com/?q=奈良公園" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">奈良公園與鹿群 Google Maps</a></li>
-                                </ul>
-                            </div>
-                            <!-- 類別 4 -->
-                            <div class="space-y-1.5">
-                                <p class="font-bold text-[#3F5E4D] border-b border-emerald-100 pb-1">🍽️ 特色餐廳快速導航</p>
-                                <ul class="space-y-1 list-disc pl-4 text-stone-600">
-                                    <li><a href="https://maps.google.com/?q=清水順正+鴨川茶寮" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">D1 晚餐：清水順正 鴨川茶寮 地圖</a></li>
-                                    <li><a href="https://www.tofu-junsei.com/" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">D1 晚餐：清水順正 官方網站</a></li>
-                                    <li><a href="https://maps.app.goo.gl/m79rCshS82yHsh78A" target="_blank" class="text-emerald-700 underline hover:text-emerald-950">D5 午餐：嵐山 豆腐稻 地圖</a></li>
-                                </ul>
-                            </div>
-                        </div>
-
                     </div>
                 </details>
             </div>
@@ -125,65 +96,50 @@
             <div class="bg-white rounded-xl shadow-sm border border-emerald-100 p-5 space-y-4">
                 <div class="border-b border-stone-100 pb-3">
                     <span class="bg-[#3F5E4D] text-white text-xs px-2.5 py-1 rounded-md font-bold uppercase tracking-wider">Day 1 行程</span>
-                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">星宇啟航 → 入境神戶 → 新幹線極速移宿京都</h3>
+                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">星宇啟航 → 神戶PortLiner轉阪急 → 入住京都河原町</h3>
                 </div>
 
-                <div class="bg-[#F1F5F2] border border-emerald-200 text-[#2F473A] p-3 rounded-lg font-medium text-xs flex items-center gap-2">
-                    ⏱️ <p><b>機場報到：</b>班機 08:45 起飛，請於 <b>07:15 前</b> 抵達台中國際機場辦理登機。</p>
+                <div class="bg-[#F1F5F2] border border-emerald-200 text-[#2F473A] p-3 rounded-lg font-medium text-xs flex flex-col gap-1">
+                    <p class="font-bold flex items-center gap-1">🚖 機場接送專車預約：</p>
+                    <p class="text-stone-700">預約 <b>06:10</b> 專車於住家樓下集合，預計 <b>06:45 前</b> 順利抵達台中國際機場。</p>
                 </div>
 
                 <div class="flex text-sm">
                     <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">08:45-12:30</div>
-                    <div><b>星宇航空 JX306</b> 自台中直飛神戶機場 (12:30抵達)，精緻小機場出關步調非常快。</div>
-                </div>
-
-                <!-- D1 午餐項目 -->
-                <div class="border-l-4 border-amber-400 bg-amber-50/40 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-amber-800 shrink-0">🍱 🍱 午餐</div>
-                    <div class="text-xs text-stone-600">
-                        <span class="font-bold text-stone-800 block">隨機應變 / 鐵道便當體驗</span>
-                        因剛下飛機且正值移動轉車期，建議全家可在<b>【新神戶站】</b>挑選精緻的日本當地鐵路便當（Ekiben）帶上新幹線享用，既省時又能體驗日本特有的便當文化！
-                    </div>
+                    <div><b>星宇航空 JX306</b> 自台中直飛神戶機場 (12:30抵達)。</div>
                 </div>
 
                 <div class="flex bg-stone-50 p-3 rounded-lg border border-stone-200/60 text-sm flex-col space-y-2">
                     <div class="flex">
-                        <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">🚌 利木津巴士</div>
-                        <div>於航廈外巴士站，搭乘前往<b>新神戶站</b>的利木津巴士（每小時的55分發車）。</div>
-                    </div>
-                    <a href="https://timetable.nishinihonjrbus.co.jp/timeline/2-2-D-2Kobe.html" target="_blank" class="text-xs text-emerald-700 font-bold underline pl-24 flex items-center gap-1">🌐 點此查看：神戶機場利木津巴士即時時刻表</a>
-                </div>
-
-                <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">14:00-14:30</div>
-                    <div>新神戶站購買<b>新幹線單程票</b>，28分鐘極速直達京都車站。</div>
-                </div>
-
-                <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">14:45-15:20</div>
-                    <div>
-                        🔄 <b>無縫公車：</b>前往<b>後站（八條東口）</b>搭乘<b>311或312路公車</b>，直達清水五條「万葉庵」辦理 Check-in。
-                    </div>
-                </div>
-
-                <div class="flex bg-emerald-50/60 p-3 rounded-lg border border-emerald-100 text-sm">
-                    <div class="w-24 font-mono font-bold text-[#3F5E4D] shrink-0">15:40-17:30</div>
-                    <div>
-                        👣 <b>京都初印象慢散：</b><br>
-                        安頓行李後，全家悠閒漫步至旁邊的<b>【鴨川畔】</b>吹拂微風，隨後走入保留古樸町家風情的<b>【宮川町茶屋街】</b>。
-                    </div>
-                </div>
-
-                <!-- D1 晚餐項目 -->
-                <div class="border-l-4 border-emerald-600 bg-[#F1F5F2] p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍽️ 🍽️ 晚餐</div>
-                    <div class="text-xs text-stone-600 space-y-1">
-                        <span class="font-bold text-[#2F473A] block text-sm">【清水順正 鴨川茶寮】(18:00 已預約)</span>
-                        <span>於古意盎然的京風庭園中享用正統精緻湯豆腐會席，洗去首日搭機的疲憊。</span>
-                        <div class="pt-1 flex gap-3">
-                            <a href="https://maps.google.com/?q=清水順正+鴨川茶寮" target="_blank" class="text-emerald-700 font-bold underline">🌐 Google 地圖導航</a>
-                            <a href="https://www.tofu-junsei.com/" target="_blank" class="text-emerald-700 font-bold underline">🌐 官方網站首頁</a>
+                        <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">12:50-13:20</div>
+                        <div class="space-y-1">
+                            <p class="font-bold text-stone-800">🚝 神戶Port Liner 電車：</p>
+                            <p class="text-xs text-stone-600">入境後搭乘神戶 Port Liner (ポートライナー) 直達「神戶三宮站」。</p>
                         </div>
+                    </div>
+                </div>
+
+                <div class="flex text-sm">
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">13:30-14:40</div>
+                    <div class="space-y-1">
+                        <p class="font-bold text-stone-800">🚃 阪急電鐵無縫轉乘：</p>
+                        <p class="text-xs text-stone-600">自阪急神戶三宮站搭乘<b>阪急神戶線特急</b>至「十三站」，同站對面月台順暢轉乘<b>阪急京都線特急</b>直達「京都河原町站」。出站即可輕鬆步行至飯店。</p>
+                    </div>
+                </div>
+
+                <div class="flex bg-emerald-50/80 p-3 rounded-lg border border-emerald-100 text-sm">
+                    <div class="w-24 font-mono font-bold text-[#3F5E4D] shrink-0">15:00 點</div>
+                    <div class="space-y-1">
+                        <p class="font-bold text-[#2F473A]">🏨 入住 Good Nature Hotel Kyoto：</p>
+                        <p class="text-xs text-stone-600">辦理入住，安頓行李。飯店直結河原町熱鬧商圈，位置絕佳！</p>
+                    </div>
+                </div>
+
+                <div class="border-l-4 border-emerald-600 bg-[#F1F5F2] p-3 rounded-r-lg text-sm flex items-start gap-2">
+                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍽️ 晚餐</div>
+                    <div class="text-xs text-stone-600 space-y-1">
+                        <span class="font-bold text-[#2F473A] block text-sm">【清水順正 鴨川茶寮】(預約18:00) / 鴨川散策</span>
+                        <span>安頓完後步行前往鴨川畔散步，並享用精緻湯豆腐料理。</span>
                     </div>
                 </div>
             </div>
@@ -194,64 +150,43 @@
             <div class="bg-white rounded-xl shadow-sm border border-emerald-100 p-5 space-y-4">
                 <div class="border-b border-stone-100 pb-3">
                     <span class="bg-[#3F5E4D] text-white text-xs px-2.5 py-1 rounded-md font-bold uppercase tracking-wider">Day 2 行程</span>
-                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">清水寺清晨深度散策 → 祇園白川平緩咖啡慢逛</h3>
+                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">嵐山竹林漫悠 → 下午前往大阪門真 Costco & LaLaport 雙購物</h3>
                 </div>
 
-                <!-- 景點簡介下拉選單 -->
-                <div class="bg-stone-50 border border-stone-200 rounded-lg overflow-hidden">
-                    <details class="group/intro2">
-                        <summary class="flex justify-between items-center p-3 text-xs font-bold text-stone-700 cursor-pointer hover:bg-stone-100 select-none">
-                            <span>🌿 景點圖鑑故事：世界遺產 【音羽山 清水寺】(點擊展開)</span>
-                            <span class="text-emerald-600 group-open/intro2:rotate-180 transition-transform">▼</span>
-                        </summary>
-                        <div class="p-4 bg-white border-t border-stone-100 text-xs text-stone-600 space-y-2 leading-relaxed">
-                            <p class="font-bold text-[#3F5E4D]">⛩️ 關於清水寺：</p>
-                            <p>始建於公元778年，是京都最古老的寺院。其最著名的是沒用過一根釘子、全由139根高大圓木縱橫交錯支撐起來的「清水舞台」，高懸於懸崖之上的舞台視野開闊，四季景色如詩如畫。</p>
-                        </div>
-                    </details>
+                <div class="flex text-sm">
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">08:45-12:30</div>
+                    <div>搭乘阪急前往嵐山，漫步<b>渡月橋、竹林之道</b>與搭乘<b>嵯峨野小火車</b>。</div>
                 </div>
 
-                <div class="flex text-sm bg-emerald-50/30 p-3 rounded-lg border border-emerald-100/60 flex-col space-y-2">
+                <div class="border-l-4 border-emerald-600 bg-emerald-50/50 p-3 rounded-r-lg text-sm flex items-start gap-2">
+                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍱 午餐</div>
+                    <div class="text-xs text-stone-600">
+                        <span class="font-bold text-[#2F473A] block">【嵐山 豆腐稻】</span>
+                        享用道地極致京湯葉（豆腐皮）御膳料理。
+                    </div>
+                </div>
+
+                <div class="flex bg-amber-50/60 p-3 rounded-lg border border-amber-200 text-sm flex-col space-y-2">
                     <div class="flex">
-                        <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">07:30-10:00</div>
+                        <div class="w-24 font-mono font-bold text-amber-900 shrink-0">15:00 轉乘</div>
                         <div class="space-y-1">
-                            <p class="font-bold text-[#2F473A]">👣 清晨清水寺深度活動：</p>
-                            <p class="text-xs text-stone-600">自民宿步行上山避開人潮。可於舞台遠眺京都市景，隨後前往<b>【音羽之瀧】</b>挑選代表「健康長壽/學業/戀愛」的泉水飲用祈福。接著漫步求姻緣家庭和睦的<b>【地主神社】</b>與後方竹林道。</p>
+                            <p class="font-bold text-amber-950">🛍️ 門真購物大作戰路線：</p>
+                            <p class="text-xs text-stone-700">自阪急電車搭至<b>「南茨木站」</b>，轉乘<b>大阪單軌電車 (Osaka Monorail)</b> 至<b>「門真市站」</b>。</p>
                         </div>
+                    </div>
+                </div>
+
+                <div class="flex bg-stone-50 p-3 rounded-lg border border-stone-200 text-sm">
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">16:00-19:30</div>
+                    <div class="space-y-1">
+                        <p class="font-bold text-stone-800">🛒 大阪 Costco 門真門市 (主要) & LaLaport (次要)：</p>
+                        <p class="text-xs text-stone-600">爆買日本限定 Costco 商品與血拼 LaLaport 流行品牌，逛累了可在 LaLaport 美食街用餐。</p>
                     </div>
                 </div>
 
                 <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">10:00-11:30</div>
-                    <div>👣 <b>古街慢走：</b>順著下坡輕鬆散步產寧坂(三年坂)與二年坂，欣賞沿途老店。</div>
-                </div>
-
-                <!-- D2 午餐項目 (移除取消提示) -->
-                <div class="border-l-4 border-amber-400 bg-amber-50/40 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-amber-800 shrink-0">🍱 🍱 午餐</div>
-                    <div class="text-xs text-stone-600">
-                        <span class="font-bold text-stone-800 block">隨機應變 / 漫遊美食</span>
-                        為了讓整趟旅程步調更輕鬆、保留最大彈性，今天午餐改為<b>現場彈性挑選</b>！產寧坂與二年坂沿途有非常多古色古香的京風蕎麥麵、日式烏龍麵、親子丼或町家特色簡餐，走到哪吃到哪，輕鬆無負擔。
-                    </div>
-                </div>
-
-                <div class="flex bg-emerald-50/40 p-3 rounded-lg border border-emerald-100/60 flex-col gap-2 text-sm">
-                    <div class="font-bold text-[#3F5E4D] font-mono">下午 Chill 漫活</div>
-                    <div class="space-y-1">
-                        <p class="font-bold text-[#2F473A]">☕ 祇園白川垂柳流水與四條河原町逛街：</p>
-                        <p class="text-stone-600 text-xs">
-                            午後前往<b>【祇園白川】</b>，這裡垂柳輕拂、石板路平坦極適合長輩拍照，累了就找間咖啡店歇腳。傍晚散步到<b>【四條河原町】</b>。此區人行道寬敞設有天棚，伴手禮店林立，走累了隨時可进百貨公司吹冷氣休息。
-                        </p>
-                    </div>
-                </div>
-
-                <!-- D2 晚餐項目 -->
-                <div class="border-l-4 border-amber-400 bg-amber-50/40 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-amber-800 shrink-0">🍽️ 🍽️ 晚餐</div>
-                    <div class="text-xs text-stone-600">
-                        <span class="font-bold text-stone-800 block">隨機應變 / 待定</span>
-                        配合傍晚在<b>【四條河原町/祇園】</b>一帶的逛街行程，晚餐採隨性盲選。不論是高島屋百貨美食街的精緻炸豬排、道地迴轉壽司，或是巷弄內的日式定食，大家想吃什麼就選什麼，充滿冒險樂趣！
-                    </div>
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">20:00 後</div>
+                    <div>搭乘<b>京阪電車</b>直達返回「京都河原町站」，回 Good Nature Hotel 休息。</div>
                 </div>
             </div>
         </div>
@@ -261,64 +196,29 @@
             <div class="bg-white rounded-xl shadow-sm border border-emerald-100 p-5 space-y-4">
                 <div class="border-b border-stone-100 pb-3">
                     <span class="bg-[#3F5E4D] text-white text-xs px-2.5 py-1 rounded-md font-bold uppercase tracking-wider">Day 3 行程</span>
-                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">宇治極致茶香古蹟 → 奈良小鹿親密接觸漫步</h3>
+                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">宇治極致茶香古蹟 → 奈良公園親密餵小鹿</h3>
                 </div>
 
                 <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">08:15-08:50</div>
-                    <div>自清水五條站搭乘<b>京阪本線</b>轉乘<b>京阪宇治線</b>直達宇治。</div>
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">08:15-11:30</div>
+                    <div>京阪電車至宇治，參觀<b>平等院鳳凰堂</b>與<b>對鳳庵</b>正統抹茶刷茶體驗。</div>
                 </div>
 
-                <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">09:00-11:15</div>
-                    <div>
-                        <b>宇治悠閒晨光：</b>造訪結合枯山水的星巴克，悠閒散步進入世界遺產<b>【平等院鳳凰堂】</b>。
-                    </div>
-                </div>
-
-                <div class="border-t border-dashed border-stone-200 pt-3 flex items-start bg-[#F1F5F2] p-3 rounded-lg text-sm">
-                    <div class="w-24 font-mono font-bold text-[#3F5E4D] shrink-0">11:30 體驗</div>
-                    <div>
-                        <span class="font-bold text-[#2F473A]">【宇治市營茶室 對鳳庵】</span>
-                        <span class="block text-xs text-stone-600 mt-1">由在地茶道大師一對一引導的正統抹茶刷茶與品茗體驗。</span>
-                    </div>
-                </div>
-
-                <!-- D3 午餐項目 -->
                 <div class="border-l-4 border-emerald-600 bg-emerald-50/50 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍱 🍱 午餐</div>
+                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍱 午餐</div>
                     <div class="text-xs text-stone-600">
-                        <span class="font-bold text-[#2F473A] block">🍜 宇治限定・綜合抹茶拉麵特餐</span>
-                        於宇治平等院表參道名店（如伊藤久右衛門或中村藤吉）品嚐在地限定、將甘醇茶香完美融入麵條與鮮美湯頭中的道地抹茶拉麵或茶蕎麥麵。
+                        <span class="font-bold text-[#2F473A] block">🍜 宇治限定・抹茶拉麵 / 茶蕎麥麵</span>
                     </div>
                 </div>
 
-                <!-- D3 交通更新：補回 JR 奈良線時刻表 -->
-                <div class="flex bg-stone-50 p-3 rounded-lg border border-stone-200/60 text-sm flex-col space-y-2">
-                    <div class="flex">
-                        <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">13:45-14:30</div>
-                        <div>自 JR 宇治站搭乘<b>JR 奈良線快速列車</b>，約28-30分鐘直達 JR 奈良站（亦可轉近鐵）。</div>
-                    </div>
-                    <a href="https://www.westjr.co.jp/global/tc/timetable/" target="_blank" class="text-xs text-emerald-700 font-bold underline pl-24 flex items-center gap-1">🌐 點此查看：JR西日本 官方繁中時刻表查詢系統</a>
+                <div class="flex text-sm">
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">13:45-16:30</div>
+                    <div>搭乘 JR 奈良線前往<b>奈良公園</b>餵鹿、漫步東大寺參道。</div>
                 </div>
 
-                <div class="flex bg-emerald-50 border border-emerald-200 p-4 rounded-xl flex-col space-y-2 text-sm">
-                    <div class="flex">
-                        <div class="w-24 font-mono font-bold text-[#3F5E4D] shrink-0">14:45-16:30</div>
-                        <div class="space-y-1">
-                            <p class="font-bold text-[#2F473A]">🦌 奈良公園・歡樂餵小鹿趣味體驗：</p>
-                            <p class="text-xs text-stone-600">步行至廣闊的<b>【奈良公園】</b>，買份「鹿仙貝」體驗餵鹿。記得對小鹿「輕輕點頭敬禮」，牠們也會懂禮貌地鞠躬回禮喔！被包圍時張開雙手展示「手空空」即可，十分安全逗趣。</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- D3 晚餐項目 -->
                 <div class="border-l-4 border-amber-400 bg-amber-50/40 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-amber-800 shrink-0">🍽️ 🍽️ 晚餐</div>
-                    <div class="text-xs text-stone-600">
-                        <span class="font-bold text-stone-800 block">隨機應變 / 待定</span>
-                        傍晚搭乘近鐵與京阪電車返回京都清水五條。晚餐建議可以直接在<b>【京都車站大樓】</b>享用，或回到民宿周邊尋找在地日式居酒屋、熱騰騰的日式家庭烏龍麵，隨心所欲安排。
-                    </div>
+                    <div class="w-20 font-bold text-amber-800 shrink-0">🍽️ 晚餐</div>
+                    <div class="text-xs text-stone-600">返回京都車站大樓拉麵小路或河原町商圈隨心享用。</div>
                 </div>
             </div>
         </div>
@@ -328,48 +228,30 @@
             <div class="bg-white rounded-xl shadow-sm border border-emerald-100 p-5 space-y-4">
                 <div class="border-b border-stone-100 pb-3">
                     <span class="bg-[#3F5E4D] text-white text-xs px-2.5 py-1 rounded-md font-bold uppercase tracking-wider">Day 4 行程</span>
-                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">海之京都免轉車：天橋立 ＋ 伊根舟屋專車一日遊</h3>
+                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">清水寺清晨深度散策 → 祇園白川與河原町愜意漫活</h3>
                 </div>
 
-                <div class="bg-emerald-50 border border-emerald-200 p-3 rounded-lg text-xs flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
-                    <div>
-                        <span class="font-bold text-[#2F473A]">🛒 KKday 經典一日遊票券平台：</span>
-                        <span class="block text-stone-600 mt-0.5">免去郊區轉乘鐵道的辛勞，京都車站定點上下車，長輩一路安穩補眠。</span>
-                    </div>
-                    <a href="https://www.kkday.com/zh-tw/product/productlist/%E5%A4%A9%E6%A9%8B%E7%AB%8B?tab_key=" target="_blank" class="bg-[#3F5E4D] text-white px-3 py-1.5 rounded text-xs font-bold whitespace-nowrap hover:bg-[#2F473A] transition-colors shadow-sm">🌐 查看 KKday 行程</a>
-                </div>
-
-                <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">08:00</div>
-                    <div>🚌 京都車站集合搭上一日遊冷氣專車，揮別轉車煩惱。</div>
-                </div>
-
-                <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">11:30-13:30</div>
-                    <div><b>伊根巡航：</b>搭乘平穩的觀光船巡遊海上一字排開的特殊舟屋建築，可在甲板餵食海鷗。</div>
-                </div>
-
-                <!-- D4 午餐項目 -->
-                <div class="border-l-4 border-emerald-600 bg-emerald-50/50 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍱 🍱 午餐</div>
-                    <div class="text-xs text-stone-600">
-                        <span class="font-bold text-[#2F473A] block">🍱 在地特色海鮮饗宴 / 文蛤釜飯</span>
-                        隨一日遊專車安排，在伊根灣畔或天橋立老街旁，品嚐由日本海當日現撈海產製成的限定海鮮丼飯，或熱騰騰、香氣撲鼻的在地名產文蛤釜飯套餐。
+                <div class="flex text-sm bg-emerald-50/30 p-3 rounded-lg border border-emerald-100/60">
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">07:30-10:00</div>
+                    <div class="space-y-1">
+                        <p class="font-bold text-[#2F473A]">⛩️ 清晨清水寺與音羽之瀧：</p>
+                        <p class="text-xs text-stone-600">自飯店悠閒步行上山避開人潮，遠眺京都市景，喝泉水祈福。</p>
                     </div>
                 </div>
 
                 <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">14:00-16:00</div>
-                    <div><b>天橋立飛龍觀：</b>搭乘平穩安全的單軌電車緩步上山，倒過來觀賞著名的日本三景松林沙洲。</div>
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">10:00-11:30</div>
+                    <div>👣 產寧坂(三年坂)、二年坂輕鬆散步慢逛。</div>
                 </div>
 
-                <!-- D4 晚餐項目 -->
-                <div class="border-l-4 border-emerald-600 bg-emerald-50/50 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍽️ 🍽️ 晚餐</div>
-                    <div class="text-xs text-stone-600">
-                        <span class="font-bold text-[#2F473A] block">🍽️ 京都車站大樓 / Porta 地下街美食</span>
-                        約 19:30 專車送回京都車站。直接就地前往大樓內著名的「拉麵小路」或平坦好逛的 Porta 地下街，自由選擇熱騰騰的炭火串燒、炸豬排定食或蛋包飯。
-                    </div>
+                <div class="border-l-4 border-amber-400 bg-amber-50/40 p-3 rounded-r-lg text-sm flex items-start gap-2">
+                    <div class="w-20 font-bold text-amber-800 shrink-0">🍱 午餐</div>
+                    <div class="text-xs text-stone-600">老街隨性選擇京風烏龍麵或日式定食。</div>
+                </div>
+
+                <div class="flex bg-emerald-50/40 p-3 rounded-lg border border-emerald-100/60 flex-col gap-1 text-sm">
+                    <div class="font-bold text-[#3F5E4D] font-mono">14:00-17:00</div>
+                    <p class="text-stone-600 text-xs">漫步<b>祇園白川</b>看垂柳，下午至<b>四條河原町/高島屋/錦市場</b>熱鬧逛街，累了隨時秒回飯店休息。</p>
                 </div>
             </div>
         </div>
@@ -379,44 +261,29 @@
             <div class="bg-white rounded-xl shadow-sm border border-emerald-100 p-5 space-y-4">
                 <div class="border-b border-stone-100 pb-3">
                     <span class="bg-[#3F5E4D] text-white text-xs px-2.5 py-1 rounded-md font-bold uppercase tracking-wider">Day 5 行程</span>
-                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">阪急優雅前往嵐山 → 移宿神戶共構飯店 ＋ 高 CP 值神戶牛饗宴</h3>
+                    <h3 class="text-lg font-bold text-[#3F5E4D] mt-2">移宿神戶三宮雷姆+飯店 → 異人館與港灣海風 → 神戶牛排大餐</h3>
                 </div>
 
                 <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">08:45-09:30</div>
-                    <div>退房寄存行李。河原町站搭乘<b>阪急京都線</b>至「桂」站轉嵐山線直達嵐山。</div>
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">09:00-10:00</div>
+                    <div>退房後搭乘阪急或電車直達<b>神戶三宮站</b>。</div>
+                </div>
+
+                <div class="flex bg-emerald-50 p-3 rounded-lg border border-emerald-200 text-sm">
+                    <div class="w-24 font-mono font-bold text-[#3F5E4D] shrink-0">🏨 飯店寄放</div>
+                    <div>入住<b>神戶三宮雷姆+飯店 (remm Plus)</b>（直結車站正上方），先寄放行李。</div>
                 </div>
 
                 <div class="flex text-sm">
-                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">10:02-12:30</div>
-                    <div>
-                        搭乘熱門的 <b>嵯峨野小火車</b> 飽覽溪谷，隨後散步穿梭唯美清幽的<b>【竹林幽徑】</b>與渡月橋。
-                    </div>
+                    <div class="w-24 font-mono font-bold text-[#4D6A4F] shrink-0">10:30-16:30</div>
+                    <div>參觀<b>北野異人館街</b>(風見雞館)，下午漫步至<b>神戶港 Mosaic 廣場</b>吹海風拍照。</div>
                 </div>
 
-                <!-- D5 午餐項目 -->
                 <div class="border-l-4 border-emerald-600 bg-emerald-50/50 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍱 🍱 午餐</div>
-                    <div class="text-xs text-stone-600">
-                        <span class="font-bold text-[#2F473A] block">【嵐山 豆腐稻】</span>
-                        精心安排精緻清雅的京湯葉（豆腐皮）特色御膳，精美擺盤搭配平緩的店內環境，是造訪嵐山最受長輩歡迎的舒心午餐首選。<br>
-                        <a href="https://maps.app.goo.gl/m79rCshS82yHsh78A" target="_blank" class="text-emerald-700 font-bold underline text-[11px]">🌐 查看餐廳 Google Maps 地圖</a>
-                    </div>
-                </div>
-
-                <div class="flex bg-stone-50 p-3 rounded-lg border border-stone-200 text-xs flex-col gap-1">
-                    <p class="font-bold text-stone-800">🔄 15:00-17:00 提領大行李移宿神戶：</p>
-                    <p class="text-stone-600">回民宿提領行李，搭乘新幹線極速前往新神戶站，直接入住專屬通道共構的【神戶全日空皇冠假日酒店】，拉行李免走冤枉路。</p>
-                </div>
-
-                <!-- D5 晚餐項目 -->
-                <div class="border-l-4 border-emerald-600 bg-emerald-50/50 p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍽️ 🍽️ 晚餐</div>
+                    <div class="w-20 font-bold text-[#3F5E4D] shrink-0">🍽️ 晚餐</div>
                     <div class="text-xs text-stone-600 space-y-1">
-                        <span class="font-bold text-[#2F473A] block text-sm">🥩 老字號高 CP 值神戶牛排鐵板燒（如 Steakland / Ishida）</span>
-                        <p class="leading-relaxed">
-                            嚴選當地人氣、每人預算約 5,000 ~ 8,000 日圓的中價位牛排館。把包裝成本直接回饋在頂級肉質上，全家圍坐在大鐵板前觀賞主廚現煎手藝，品嚐入口即化的頂級正宗神戶牛！(亦提供雞豬海鮮特餐)
-                        </p>
+                        <span class="font-bold text-[#2F473A] block text-sm">🥩 頂級神戶牛排鐵板燒（如 Steakland / Ishida）</span>
+                        <span>觀賞主廚現場煎烤手藝，品嚐入口即化的神戶牛排！</span>
                     </div>
                 </div>
             </div>
@@ -427,42 +294,26 @@
             <div class="bg-[#2F473A] rounded-xl shadow-sm border border-[#1E2E25] p-5 space-y-4 text-stone-100">
                 <div class="border-b border-[#1E2E25] pb-3">
                     <span class="bg-[#3F5E4D] text-white text-xs px-2.5 py-1 rounded-md font-bold uppercase tracking-wider">Day 6 行程</span>
-                    <h3 class="text-lg font-bold text-emerald-300 mt-2">神戶高空慵懶晨光 → 星宇航空極致舒適返台</h3>
+                    <h3 class="text-lg font-bold text-emerald-300 mt-2">神戶晨光分道送車 → 神戶機場星宇飛返台中</h3>
                 </div>
 
                 <div class="flex text-sm text-emerald-100/90">
-                    <div class="w-24 font-mono font-bold text-emerald-300/70 shrink-0">08:30-10:15</div>
-                    <div>在 ANA 酒店悠閒享用高空自助早餐，回房打包行李並眺望蔚藍神戶港景。</div>
+                    <div class="w-24 font-mono font-bold text-emerald-300/70 shrink-0">09:00-10:00</div>
+                    <div>雷姆+飯店辦理退房與收拾行李。</div>
                 </div>
 
-                <div class="flex text-sm text-emerald-100/90">
-                    <div class="w-24 font-mono font-bold text-emerald-300/70 shrink-0">10:40-11:15</div>
-                    <div>自新神戶站直接搭乘<b>利木津公車</b>，約35分鐘免轉車直達神戶機場。</div>
-                </div>
-
-                <!-- D6 午餐項目 -->
-                <div class="border-l-4 border-amber-400 bg-[#1E2E25] p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-amber-300 shrink-0">🍱 🍱 午餐</div>
-                    <div class="text-xs text-emerald-100/80">
-                        <span class="font-bold text-emerald-300 block">隨機應變 / 機場自由覓食或機上精緻餐點</span>
-                        班機為 13:30 起飛。抵達神戶機場並辦理登機後，可以選擇在精緻便利的神戶機場航廈商店購買在地輕食伴手禮，或是直接在飛機上優雅享受星宇航空備受好評的精品級機上熱騰騰大餐！
-                    </div>
+                <div class="flex bg-[#1E2E25] p-3 rounded-lg border border-emerald-800 text-xs flex-col gap-2">
+                    <p class="font-bold text-emerald-300">🚄 貼心分流送車規劃：</p>
+                    <p class="text-emerald-100/80">陪同<b>笨豬 (妹妹)</b>前往「新神戶站」搭乘新幹線；其餘 3 人自神戶三宮搭乘<b>利木津公車</b>直達神戶機場。</p>
                 </div>
 
                 <div class="flex text-emerald-300 font-bold border-t border-dashed border-emerald-800 pt-3 text-sm">
                     <div class="w-24 font-mono shrink-0">13:30-15:35</div>
-                    <div>
-                        <b>星宇航空 JX307</b> 飛返台中國際機場(15:35降落)，平安歸國。
-                    </div>
+                    <div><b>星宇航空 JX307</b> 飛返台中國際機場 (15:35降落)。</div>
                 </div>
 
-                <!-- D6 晚餐項目 -->
-                <div class="border-l-4 border-amber-400 bg-[#1E2E25] p-3 rounded-r-lg text-sm flex items-start gap-2">
-                    <div class="w-20 font-bold text-amber-300 shrink-0">🍽️ 🍽️ 晚餐</div>
-                    <div class="text-xs text-emerald-100/80">
-                        <span class="font-bold text-emerald-300 block">返台溫馨家常便飯（隨機應變）</span>
-                        下午 15:35 抵達台中，到家安頓行李後，晚餐採<b>隨機應變</b>。全家可以舒舒服服地在台灣熟悉的家鄉小吃店、或是直接外送外帶最懷念的台灣熱炒美食，為這趟完美的關西慢活山海之旅畫下最溫馨的句點！
-                    </div>
+                <div class="bg-[#1E2E25] p-3 rounded-lg text-xs text-amber-300 border border-amber-500/30">
+                    🚖 <b>已預約 16:30 機場接送專車</b>，接送全家人順利平安返家！
                 </div>
             </div>
         </div>
@@ -487,8 +338,6 @@
                 <button onclick="closeModal('feedbackModal')" class="text-emerald-100 hover:text-white text-lg">✕</button>
             </div>
             <div class="p-6 flex-grow overflow-y-auto">
-                
-                <!-- Step 1: Who am I -->
                 <div id="step1" class="space-y-4">
                     <p class="font-bold text-center text-stone-700 text-base">✨ 請問你是誰？</p>
                     <div class="grid grid-cols-2 gap-3">
@@ -499,105 +348,42 @@
                     </div>
                 </div>
 
-                <!-- Step 2: 選擇月份與時間 -->
-                <div id="step2" class="hidden space-y-5">
-                    <p class="font-bold text-stone-700 text-sm text-center">🗓️ 請問 7、8、9 月，您哪個時間「最有空」？</p>
-                    <div class="space-y-4">
-                        <div>
-                            <p class="text-xs font-bold text-stone-400 mb-2">1. 選擇月份（單選）</p>
-                            <div class="grid grid-cols-3 gap-2" id="monthContainer">
-                                <button onclick="selectMonth('7月')" class="p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] month-btn">7月</button>
-                                <button onclick="selectMonth('8月')" class="p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] month-btn">8月</button>
-                                <button onclick="selectMonth('9月')" class="p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] month-btn">9月</button>
-                            </div>
-                        </div>
-                        <div>
-                            <p class="text-xs font-bold text-stone-400 mb-2">2. 選擇時間段（單選）</p>
-                            <div class="grid grid-cols-3 gap-2" id="timingContainer">
-                                <button onclick="selectTiming('月初')" class="p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] timing-btn">月初</button>
-                                <button onclick="selectTiming('月中')" class="p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] timing-btn">月中</button>
-                                <button onclick="selectTiming('月底')" class="p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] timing-btn">月底</button>
-                            </div>
-                        </div>
-                    </div>
-                    <button onclick="goToStep(3)" id="timeNextBtn" disabled class="w-full bg-stone-300 text-stone-500 py-2.5 rounded-xl font-bold text-sm cursor-not-allowed transition-all mt-4">確認時間，下一步</button>
-                </div>
-
-                <!-- Step 3: Rating -->
-                <div id="step3" class="hidden space-y-5 text-center">
-                    <p class="font-bold text-stone-700 text-base">⭐ 評分這份網站行程規劃</p>
-                    <div class="flex justify-center gap-2 text-3xl" id="starContainer">
-                        <span onclick="setRating(1)" class="cursor-pointer text-stone-300 hover:scale-110 transition-transform star">★</span>
-                        <span onclick="setRating(2)" class="cursor-pointer text-stone-300 hover:scale-110 transition-transform star">★</span>
-                        <span onclick="setRating(3)" class="cursor-pointer text-stone-300 hover:scale-110 transition-transform star">★</span>
-                        <span onclick="setRating(4)" class="cursor-pointer text-stone-300 hover:scale-110 transition-transform star">★</span>
-                        <span onclick="setRating(5)" class="cursor-pointer text-stone-300 hover:scale-110 transition-transform star">★</span>
-                    </div>
-                    <button onclick="goToStep(4)" id="nextBtn" disabled class="w-full bg-stone-300 text-stone-500 py-2.5 rounded-xl font-bold text-sm cursor-not-allowed transition-all">下一步</button>
-                </div>
-
-                <!-- Step 4: Disliked Days -->
-                <div id="step4" class="hidden space-y-4">
-                    <p class="font-bold text-stone-700 text-sm text-center">❌ 選出「我不滿意的行程」 (可複選，皆滿意直接點下一步)</p>
+                <div id="step2" class="hidden space-y-4">
+                    <p class="font-bold text-stone-700 text-sm text-center">❌ 選出「我不滿意的行程」</p>
                     <div class="space-y-2 max-h-[35vh] overflow-y-auto pr-1">
-                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D1" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D1：移宿京都與鴨川漫散</span></label>
-                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D2" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D2：清水寺深度遊與隨機美食</span></label>
+                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D1" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D1：移宿 Good Nature Hotel 與鴨川</span></label>
+                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D2" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D2：嵐山慢遊與門真 Costco/LaLaport</span></label>
                         <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D3" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D3：宇治茶香與奈良餵小鹿</span></label>
-                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D4" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D4：天橋立伊根海之京都專車</span></label>
-                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D5" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D5：嵐山慢遊與平價高CP神戶牛</span></label>
-                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D6" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D6：神戶晨光與星宇舒適返台</span></label>
+                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D4" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D4：清水寺深度遊與祇園漫活</span></label>
+                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D5" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D5：移宿神戶三宮雷姆+與神戶牛</span></label>
+                        <label class="flex items-start gap-3 p-2.5 border border-stone-200 rounded-lg cursor-pointer hover:bg-stone-50"><input type="checkbox" value="D6" class="mt-1 accent-[#3F5E4D]"><span class="text-xs font-bold text-stone-800">D6：笨豬送車與星宇專車返台</span></label>
                     </div>
-                    <button onclick="handleStep4Next()" class="w-full bg-[#3F5E4D] text-white py-3 rounded-xl font-bold text-sm shadow-md transition-all mt-2">下一步</button>
+                    <button onclick="submitAllData()" class="w-full bg-[#3F5E4D] text-white py-3 rounded-xl font-bold text-sm shadow-md transition-all mt-2">送出意見</button>
                 </div>
-
-                <!-- Step 5: Dislike Reason -->
-                <div id="step5" class="hidden space-y-4">
-                    <p class="font-bold text-[#3F5E4D] text-sm text-center">💡 既然有不滿意的地方，能悄悄告訴我們「哪裡不滿意」嗎？</p>
-                    <textarea id="dislikeReason" rows="4" class="w-full border border-stone-200 rounded-xl p-3 text-xs focus:border-[#3F5E4D] focus:ring-1 focus:ring-[#3F5E4D] outline-none placeholder-stone-400" placeholder="例如：某餐點想更換、或是希望增減景點..."></textarea>
-                    <button onclick="submitAllData()" class="w-full bg-[#3F5E4D] hover:bg-[#2F473A] text-white py-3 rounded-xl font-bold text-sm shadow-md transition-all">送出所有寶貴意見</button>
-                </div>
-
             </div>
         </div>
     </div>
 
     <!-- 彈出視窗：管理端後台 -->
     <div id="adminModal" class="fixed inset-0 bg-black/70 hidden items-center justify-center p-4 z-50">
-        <div class="bg-white rounded-2xl w-full max-w-3xl overflow-hidden shadow-2xl flex flex-col max-h-[85vh]">
+        <div class="bg-white rounded-2xl w-full max-w-2xl overflow-hidden shadow-2xl flex flex-col max-h-[85vh]">
             <div class="bg-[#1E2E25] text-stone-100 px-5 py-4 flex justify-between items-center">
                 <h3 class="font-bold text-sm tracking-wider">📊 後台數據庫管理中心</h3>
                 <button onclick="closeModal('adminModal')" class="text-stone-400 hover:text-white text-lg">✕</button>
             </div>
-            <div class="p-6 overflow-y-auto flex-grow text-sm space-y-4">
-                <div class="flex justify-between items-center border-b border-stone-200 pb-3">
-                    <p class="text-stone-500 text-xs">數據皆安全儲存於本機 LocalStorage 中。</p>
-                    <button onclick="clearDatabase()" class="bg-red-50 hover:bg-red-100 text-red-700 text-xs font-bold px-2 py-1 rounded border border-red-200">清空數據庫</button>
-                </div>
-                <div class="overflow-x-auto">
-                    <table class="w-full text-left border-collapse min-w-[650px]">
-                        <thead>
-                            <tr class="bg-stone-100 text-stone-700 text-xs uppercase font-bold border-b border-stone-200">
-                                <th class="p-3">填寫人</th>
-                                <th class="p-3">最方便時間</th>
-                                <th class="p-3">滿意度</th>
-                                <th class="p-3">不滿意天數</th>
-                                <th class="p-3">具體意見簡答</th>
-                            </tr>
-                        </thead>
-                        <tbody id="adminTableBody" class="divide-y divide-stone-100 text-stone-600 text-xs"></tbody>
-                    </table>
-                </div>
+            <div class="p-6 overflow-y-auto flex-grow text-sm">
+                <p class="text-stone-500 text-xs mb-3">數據皆安全儲存於 LocalStorage。</p>
+                <tbody id="adminTableBody"></tbody>
             </div>
         </div>
     </div>
 
     <footer class="text-center py-12 text-xs text-stone-400 border-t border-stone-200/60 bg-white mt-12">
-        <p>🌿 祝你和家人擁有一段最棒的關西慢活茶香回憶 🍵</p>
+        <p>🌿 祝全家人擁有一段完美的阪京神漫活之旅 🍵</p>
     </footer>
 
-    <!-- 核心 JavaScript -->
     <script>
-        let currentFeedback = { role: '', travelMonth: '', travelTiming: '', rating: 0, dislikedDays: [], reason: '' };
+        let currentFeedback = { role: '', dislikedDays: [] };
 
         function switchDay(dayNum) {
             document.querySelectorAll('.tab-page').forEach(page => page.classList.add('hidden'));
@@ -605,164 +391,40 @@
 
             for (let i = 1; i <= 6; i++) {
                 const btn = document.getElementById('tab-btn-' + i);
-                if (i === dayNum) {
-                    btn.className = "flex-1 min-w-[70px] text-center py-2.5 rounded-lg text-xs font-bold transition-all bg-[#3F5E4D] text-white shadow";
-                } else {
-                    btn.className = "flex-1 min-w-[70px] text-center py-2.5 rounded-lg text-xs font-medium transition-all text-stone-600 hover:bg-stone-100";
-                }
+                btn.className = (i === dayNum) ? 
+                    "flex-1 min-w-[70px] text-center py-2.5 rounded-lg text-xs font-bold transition-all bg-[#3F5E4D] text-white shadow" : 
+                    "flex-1 min-w-[70px] text-center py-2.5 rounded-lg text-xs font-medium transition-all text-stone-600 hover:bg-stone-100";
             }
         }
 
         function openFeedback() {
-            currentFeedback = { role: '', travelMonth: '', travelTiming: '', rating: 0, dislikedDays: [], reason: '' };
-            document.getElementById('dislikeReason').value = '';
             document.getElementById('feedbackModal').style.display = 'flex';
-            goToStep(1);
-            resetStars();
-            resetTimeSelection();
-            document.querySelectorAll('#step4 input[type="checkbox"]').forEach(cb => cb.checked = false);
+            document.getElementById('step1').classList.remove('hidden');
+            document.getElementById('step2').classList.add('hidden');
         }
 
-        function closeModal(id) {
-            document.getElementById(id).style.display = 'none';
-        }
-
-        function goToStep(stepNum) {
-            for (let i = 1; i <= 5; i++) {
-                const el = document.getElementById('step' + i);
-                if(el) el.classList.add('hidden');
-            }
-            document.getElementById('step' + stepNum).classList.remove('hidden');
-        }
+        function closeModal(id) { document.getElementById(id).style.display = 'none'; }
 
         function setRole(roleName) {
             currentFeedback.role = roleName;
-            goToStep(2);
-        }
-
-        function selectMonth(month) {
-            currentFeedback.travelMonth = month;
-            document.querySelectorAll('#monthContainer .month-btn').forEach(btn => {
-                btn.className = btn.innerText === month ? 
-                    "p-2 border rounded-lg text-xs font-bold bg-emerald-50 border-[#3F5E4D] text-[#3F5E4D] month-btn" :
-                    "p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] month-btn";
-            });
-            checkTimeStepValidation();
-        }
-
-        function selectTiming(timing) {
-            currentFeedback.travelTiming = timing;
-            document.querySelectorAll('#timingContainer .timing-btn').forEach(btn => {
-                btn.className = btn.innerText === timing ? 
-                    "p-2 border rounded-lg text-xs font-bold bg-emerald-50 border-[#3F5E4D] text-[#3F5E4D] timing-btn" :
-                    "p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] timing-btn";
-            });
-            checkTimeStepValidation();
-        }
-
-        function checkTimeStepValidation() {
-            const nextBtn = document.getElementById('timeNextBtn');
-            if (currentFeedback.travelMonth && currentFeedback.travelTiming) {
-                nextBtn.disabled = false;
-                nextBtn.className = "w-full bg-[#3F5E4D] text-white py-2.5 rounded-xl font-bold text-sm hover:bg-[#2F473A] transition-all mt-4";
-            }
-        }
-
-        function resetTimeSelection() {
-            document.querySelectorAll('#monthContainer .month-btn, #timingContainer .timing-btn').forEach(btn => {
-                btn.className = "p-2 border border-stone-200 rounded-lg text-xs font-medium text-stone-700 hover:border-[#3F5E4D] " + (btn.className.includes('month-btn') ? 'month-btn' : 'timing-btn');
-            });
-            const nextBtn = document.getElementById('timeNextBtn');
-            nextBtn.disabled = true;
-            nextBtn.className = "w-full bg-stone-300 text-stone-500 py-2.5 rounded-xl font-bold text-sm cursor-not-allowed transition-all mt-4";
-        }
-
-        function setRating(stars) {
-            currentFeedback.rating = stars;
-            document.querySelectorAll('.star').forEach((el, idx) => {
-                if (idx < stars) { el.classList.remove('text-stone-300'); el.classList.add('text-amber-400'); } 
-                else { el.classList.remove('text-amber-400'); el.classList.add('text-stone-300'); }
-            });
-            const nextBtn = document.getElementById('nextBtn');
-            nextBtn.disabled = false;
-            nextBtn.className = "w-full bg-[#3F5E4D] text-white py-2.5 rounded-xl font-bold text-sm hover:bg-[#2F473A] transition-all";
-        }
-
-        function resetStars() {
-            document.querySelectorAll('.star').forEach(el => { el.classList.remove('text-amber-400'); el.classList.add('text-stone-300'); });
-            const nextBtn = document.getElementById('nextBtn');
-            nextBtn.disabled = true;
-            nextBtn.className = "w-full bg-stone-300 text-stone-500 py-2.5 rounded-xl font-bold text-sm cursor-not-allowed transition-all";
-        }
-
-        function handleStep4Next() {
-            const checkedBoxes = document.querySelectorAll('#step4 input[type="checkbox"]:checked');
-            currentFeedback.dislikedDays = Array.from(checkedBoxes).map(cb => cb.value);
-            
-            if (currentFeedback.dislikedDays.length >= 1) {
-                goToStep(5);
-            } else {
-                currentFeedback.reason = '全體皆滿意，讚不絕口！';
-                submitAllData();
-            }
+            document.getElementById('step1').classList.add('hidden');
+            document.getElementById('step2').classList.remove('hidden');
         }
 
         function submitAllData() {
-            if (currentFeedback.dislikedDays.length >= 1) {
-                currentFeedback.reason = document.getElementById('dislikeReason').value.trim() || '未填寫具體原因';
-            }
-            
+            const checkedBoxes = document.querySelectorAll('#step2 input[type="checkbox"]:checked');
+            currentFeedback.dislikedDays = Array.from(checkedBoxes).map(cb => cb.value);
             let database = JSON.parse(localStorage.getItem('japan_trip_db')) || [];
-            currentFeedback.timestamp = new Date().toLocaleString('zh-TW', { hour12: false });
             database.push(currentFeedback);
             localStorage.setItem('japan_trip_db', JSON.stringify(database));
-
-            alert('✨ 提交成功！全家人的心聲與寶貴意見已被完美安全封存！');
+            alert('✨ 意見提交成功！');
             closeModal('feedbackModal');
         }
 
         function openAdmin() {
-            const pwd = prompt('🔐 請輸入後台管理密碼：');
+            const pwd = prompt('🔐 請輸入後台密碼：');
             if (pwd === '123400') {
-                renderAdminTable();
                 document.getElementById('adminModal').style.display = 'flex';
-            } else if (pwd !== null) {
-                alert('❌ 密碼錯誤，拒絕讀取敏感數據！');
-            }
-        }
-
-        function renderAdminTable() {
-            const database = JSON.parse(localStorage.getItem('japan_trip_db')) || [];
-            const tbody = document.getElementById('adminTableBody');
-            tbody.innerHTML = '';
-
-            if (database.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="5" class="p-8 text-center text-stone-400 italic">目前本機資料庫內無任何填寫紀錄。</td></tr>`;
-                return;
-            }
-
-            database.forEach(row => {
-                const tr = document.createElement('tr');
-                tr.className = "hover:bg-stone-50 transition-colors border-b border-stone-100";
-                
-                const dDays = row.dislikedDays.length > 0 ? row.dislikedDays.join(', ') : '無（完美）';
-                const convenientTime = `${row.travelMonth} ${row.travelTiming}`;
-
-                tr.innerHTML = `
-                    <td class="p-3 font-bold text-stone-800">${row.role}</td>
-                    <td class="p-3 text-emerald-800 font-medium">${convenientTime}</td>
-                    <td class="p-3 text-amber-500">${'⭐'.repeat(row.rating)}</td>
-                    <td class="p-3"><span class="${row.dislikedDays.length > 0 ? 'bg-red-50 text-red-700 px-1.5 py-0.5 rounded border border-red-100 text-[11px]' : 'text-stone-400'}">${dDays}</span></td>
-                    <td class="p-3 text-stone-600 max-w-[200px] truncate" title="${row.reason}">${row.reason}</td>
-                `;
-                tbody.appendChild(tr);
-            });
-        }
-
-        function clearDatabase() {
-            if (confirm('⚠️ 確定要徹底清空目前儲存的數據嗎？此動作不可撤銷。')) {
-                localStorage.removeItem('japan_trip_db');
-                renderAdminTable();
             }
         }
     </script>
