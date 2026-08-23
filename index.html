@@ -65,7 +65,7 @@
                                 <p class="font-bold text-[#3F5E4D] border-b border-emerald-100 pb-1">🛏️ 旅宿導航與官網</p>
                                 <ul class="space-y-1.5 list-disc pl-4 text-stone-600">
                                     <li><a href="https://www.google.com/maps/search/?api=1&query=GOOD+NATURE+HOTEL+KYOTO" target="_blank" rel="noopener" class="text-emerald-700 underline hover:text-emerald-950">GOOD NATURE HOTEL KYOTO 地圖</a></li>
-                                    <li><a href="https://goodnaturehotel.jp/" target="_blank" rel="noopener" class="text-emerald-700 underline hover:text-emerald-950">GOOD NATURE HOTEL 官方網站</a></li>
+                                    <li><a href="https://goodnaturestation.com/hotel/" target="_blank" rel="noopener" class="text-emerald-700 underline hover:text-emerald-950">GOOD NATURE HOTEL 官方網站</a></li>
                                     <li><a href="https://www.google.com/maps/search/?api=1&query=remm+plus+Kobe+Sannomiya" target="_blank" rel="noopener" class="text-emerald-700 underline hover:text-emerald-950">神戶三宮雷姆+飯店 地圖</a></li>
                                     <li><a href="https://www.hankyu-hotel.com/hotel/remm/kobe-sannomiya" target="_blank" rel="noopener" class="text-emerald-700 underline hover:text-emerald-950">remm plus 神戶三宮 官方網站</a></li>
                                 </ul>
@@ -90,27 +90,82 @@
             <div class="bg-white border border-emerald-200/60 rounded-xl overflow-hidden mt-3">
                 <details class="group/station">
                     <summary class="flex justify-between items-center font-bold cursor-pointer select-none p-3.5 bg-[#EAF0EC] hover:bg-[#E0E9E3] text-[#2F473A] text-sm transition-colors">
-                        <span class="flex items-center gap-2">🚉 常用車站日文拼音導航總表 (輸入對照)</span>
+                        <span class="flex items-center gap-2">🚉 常用車站導航總表 (一鍵複製日文漢字)</span>
                         <span class="text-emerald-700 group-open/station:rotate-180 transition-transform duration-200">▼</span>
                     </summary>
                     <div class="p-4 bg-white border-t border-emerald-100 text-xs">
-                        <p class="text-stone-500 mb-3">💡 提示：點選可複製或直接對照輸入乘車案內（如 Yahoo! 路線情報、Google Maps）。</p>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>京都：</b>京都（きょうと / Kyoto）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>京都河原町：</b>京都河原町（きょうとかわらまち / Kyoto-Kawaramachi）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>祇園四條：</b>祇園四条（ぎおんしじょう / Gion-shijo）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>嵐山：</b>嵐山（あらしやま / Arashiyama）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>嵯峨嵐山：</b>嵯峨嵐山（さがあらしやま / Saga-Arashiyama）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>龜岡：</b>亀岡（かめおか / Kameoka）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>宇治：</b>宇治（うじ / Uji）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>奈良：</b>奈良（なら / Nara）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>近鐵奈良：</b>近鉄奈良（きんてつなら / Kintetsu-Nara）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>門真市：</b>門真市（かどまし / Kadomashi）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>南茨木：</b>南茨木（みなみいばらき / Minami-Ibaraki）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>十三：</b>十三（じゅうそう / Juso）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>神戶三宮：</b>神戸三宮（こうべさんのみや / Kobe-Sannomiya）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>新神戶：</b>新神戸（しんこうべ / Shin-Kobe）</div>
-                            <div class="p-2 bg-stone-50 rounded border border-stone-200/80"><b>神戶空港：</b>神戸空港（こうべくうこう / Kobe Airport）</div>
+                        <p class="text-stone-500 mb-3 leading-relaxed">💡 提示：點擊右側 <b>📋 複製</b> 按鈕，即可將最準確的日文車站名貼上至乘車案內（如 Yahoo! 路線情報、Google Maps）查詢班次。</p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                            <!-- 京都區 -->
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>京都：</b>京都（きょうと）</div>
+                                <button onclick="copyStation('京都', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>京都河原町：</b>京都河原町（きょうとかわらまち）</div>
+                                <button onclick="copyStation('京都河原町', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>祇園四條：</b>祇園四条（ぎおんしじょう）</div>
+                                <button onclick="copyStation('祇園四条', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            
+                            <!-- 嵐山區 -->
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>嵐山：</b>嵐山（あらしやま）</div>
+                                <button onclick="copyStation('嵐山', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>嵯峨嵐山：</b>嵯峨嵐山（さがあらしやま）</div>
+                                <button onclick="copyStation('嵯峨嵐山', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>龜岡：</b>亀岡（かめおか）</div>
+                                <button onclick="copyStation('亀岡', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+
+                            <!-- 奈良/宇治 -->
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>宇治：</b>宇治（うじ）</div>
+                                <button onclick="copyStation('宇治', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>奈良：</b>奈良（なら）</div>
+                                <button onclick="copyStation('奈良', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>近鐵奈良：</b>近鉄奈良（きんてつなら）</div>
+                                <button onclick="copyStation('近鉄奈良', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+
+                            <!-- 大阪轉乘 -->
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>十三：</b>十三（じゅうそう）</div>
+                                <button onclick="copyStation('十三', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>南茨木：</b>南茨木（みなみいばらき）</div>
+                                <button onclick="copyStation('南茨木', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>門真市：</b>門真市（かどまし）</div>
+                                <button onclick="copyStation('門真市', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+
+                            <!-- 神戶區 -->
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>神戶三宮：</b>神戸三宮（こうべさんのみや）</div>
+                                <button onclick="copyStation('神戸三宮', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>新神戶：</b>新神戸（しんこうべ）</div>
+                                <button onclick="copyStation('新神戸', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
+                            <div class="flex justify-between items-center p-2 bg-stone-50 rounded border border-stone-200/80">
+                                <div><b>神戶空港：</b>神戸空港（こうべくうこう）</div>
+                                <button onclick="copyStation('神戸空港', this)" class="shrink-0 ml-2 py-1 px-2.5 bg-[#3F5E4D] hover:bg-[#2F473A] text-white rounded text-xs transition-colors shadow-sm font-medium">📋 複製</button>
+                            </div>
                         </div>
                     </div>
                 </details>
@@ -475,6 +530,29 @@
     </footer>
 
     <script>
+        // ======= 剪貼簿一鍵複製功能 =======
+        function copyStation(text, btnElement) {
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(text).then(() => {
+                    const originalText = btnElement.innerHTML;
+                    btnElement.innerHTML = '✅ 已複製';
+                    btnElement.classList.replace('bg-[#3F5E4D]', 'bg-emerald-600');
+                    btnElement.classList.replace('hover:bg-[#2F473A]', 'hover:bg-emerald-700');
+                    
+                    setTimeout(() => {
+                        btnElement.innerHTML = originalText;
+                        btnElement.classList.replace('bg-emerald-600', 'bg-[#3F5E4D]');
+                        btnElement.classList.replace('hover:bg-emerald-700', 'hover:bg-[#2F473A]');
+                    }, 1500);
+                }).catch(err => {
+                    alert('複製失敗，請手動複製！');
+                });
+            } else {
+                alert('當前瀏覽器不支援一鍵複製，請手動複製。');
+            }
+        }
+
+        // ======= 系統核心功能 =======
         let currentFeedback = { role: '', rating: 0, dislikedDays: [] };
 
         function switchDay(dayNum) {
